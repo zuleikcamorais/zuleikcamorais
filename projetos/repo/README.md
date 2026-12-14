@@ -21,50 +21,75 @@ Uma bibliotecária digital com IA que reúne consulta a conteúdos educacionais,
 
 ## 3. Funcionalidades e escopo
 
-| Funcionalidade | Objetivo | Estágio documentado |
+**Verificação funcional em 14 de dezembro de 2026** na aplicação hospedada, com conta fictícia (`demo@example.com`). As evidências são do protótipo demonstrativo, não de um serviço de produção.
+
+| Funcionalidade | O que foi observado | Situação |
 | --- | --- | --- |
-| Trilha de aprendizagem | Organizar módulos por semana e exibir progresso | Visível nas capturas |
-| Catálogo de materiais | Exibir objetivos, tipos de arquivos e respectivas origens | Visível nas capturas |
-| Busca | Disponibilizar acesso à pesquisa | Controle visível; funcionamento não testado |
-| Consulta a conteúdos | Facilitar a recuperação de conhecimento previamente estudado | Experiência apresentada no protótipo |
-| Revisão | Apoiar a retomada de conceitos | Experiência apresentada no protótipo |
-| Prática com feedback | Apoiar a aplicação de conhecimentos | Experiência apresentada no protótipo |
-| Referências às fontes | Permitir a conferência das respostas | Proposta |
-| Sinalização de ausência de informação | Evitar respostas sem apoio nos materiais | Proposta |
-| Podcasts de revisão | Explorar formatos alternativos de aprendizagem | Evolução proposta |
-| Mensagens na plataforma | Explorar apoio à interação | Evolução proposta |
+| Acesso | Entrada com e-mail fictício; recuperação de senha e envio de link retornam avisos de demonstração | Demonstrativo; sem autenticação real ou envio de e-mail |
+| Minha trilha | 6 semanas, 9 etapas, cartões e indicador de progresso | Navegação verificada |
+| Catálogo de materiais | Objetivos, tipos, nomes de arquivos, origens e responsáveis pela curadoria | Exibido; disponibilidade/autorizações dos arquivos originais não auditadas |
+| Revisão | Resumo do conceito, exemplo, conceitos relacionados e referência à fonte | Verificado |
+| Bibliotecária / busca | Consulta digitada ou por sugestões de perguntas; comparação lexical com a planilha | Verificado; relevância variável |
+| Rastreabilidade | Retorno com etapa, explicação, exemplos e indicação da fonte | Verificado no protótipo |
+| Fora do escopo | Aviso de assunto não encontrado e resposta histórica separada | Verificado com consulta sobre PyTorch |
+| Tutora / prática | Seleção de conceito, enunciado, tentativas, correção por critérios fixos, orientação e histórico | Verificado com respostas completa e parcial |
+| Utilidade da consulta | Controles “Ajudou” / “Não ajudou”, com confirmação de registro local | Ambos verificados |
+| Progresso | Etapa concluída após atender todos os critérios; indicador passou de 0% a 11% | Verificado |
+| Curadoria humana | Tratamento de Exceções (3.2) e Pipelines de RAG (6.1) sinalizados como pendentes; prática indisponível | Verificado |
+| Privacidade e saída | Aviso de armazenamento local, sair mantendo progresso ou reiniciar | Avisos e saída mantendo progresso verificados |
+| Podcasts e mensagens | Formatos alternativos e interação na plataforma | Evolução proposta; não observados nesta versão |
 
-A tabela descreve o escopo registrado pela equipe; não constitui auditoria funcional da versão atualmente hospedada.
+> **Importante:** esta versão não conecta IA generativa. A busca compara palavras da pergunta com os conceitos/materiais da planilha; a tutora utiliza critérios fixos. A proposta de bibliotecária com IA é a visão de evolução, não uma integração já implementada.
 
-## 4. Demonstração
+### Trilha demonstrada
 
-[Acessar o protótipo original](https://reporeprograma.vercel.app/).
+| Semana | Módulo | Etapas |
+| --- | --- | --- |
+| 1 | Fundamentos de Python | 1.1 Variáveis e Tipos; 1.2 Estruturas Condicionais |
+| 2 | Estruturas de Dados | 2.1 Dicionários (dict) |
+| 3 | Funções e Modularização | 3.2 Tratamento de Exceções (prática pendente) |
+| 4 | Análise de Dados com Pandas | 4.1 DataFrames no Pandas; 4.2 Tratamento de Nulos (NaN) |
+| 5 | Engenharia de Prompts & IA | 5.1 Few-Shot Prompting; 5.2 Alucinação em LLMs |
+| 6 | Projeto Final & Transição | 6.1 Pipelines de RAG (prática pendente) |
 
-### Evidências da interface original
+## 4. Demonstração e evidências
 
-Capturas fornecidas pela participante em 14 de dezembro de 2026, em modo demonstração, mostram a tela **Minha trilha**:
+[Acessar o protótipo original](https://reporeprograma.vercel.app/) · [Galeria completa e roteiro de verificação](EVIDENCIAS.md)
 
-- Indicador de progresso (0 de 9 etapas concluídas, 0% no exemplo).
-- Navegação por semanas (S1 a S6 visíveis).
-- Módulo Fundamentos de Python, com objetivos de aprendizagem.
-- Catálogo de materiais por tipo: Notebook (Jupyter) e Slides (PDF), com nome do arquivo, origem e indicação de Educadora / Coordenação.
-- Botão de busca e navegação inferior entre Trilha, Consultar e praticar e Sair.
+Capturas reais do navegador em 14/12/2026, preservando integralmente cores, ilustrações e layout do Repô. Os dados de teste são fictícios.
 
-A presença dos controles é evidência visual, não teste de funcionamento. As imagens ainda não estão anexadas ao repositório.
+### Jornada de aprendizagem
+
+| Minha trilha | Bibliotecária |
+| :---: | :---: |
+| <img src="assets/02-minha-trilha.jpg" alt="Trilha semanal com objetivos, catálogo e progresso inicial" width="450"> | <img src="assets/10-busca-conceito.jpg" alt="Busca por variáveis e tipos com explicação, exemplo e fonte" width="450"> |
+| **Organizar:** semanas, materiais e cartões. | **Consultar:** resultados fundamentados nos registros da base demonstrativa. |
+| **Tutora** | **Feedback e progresso** |
+| <img src="assets/04-tutora-atividade.jpg" alt="Tutora com atividade e campo de resposta" width="450"> | <img src="assets/05-feedback-aprovado.jpg" alt="Feedback com dois critérios atendidos, próximo passo e fonte" width="450"> |
+| **Praticar:** exercício relacionado ao conceito. | **Aprender:** critérios, explicação e orientação, sem nota. |
+
+### Evidências de responsabilidade e curadoria
+
+| Resposta fora do escopo | Curadoria humana |
+| :---: | :---: |
+| <img src="assets/09-fora-escopo.jpg" alt="Aviso de conteúdo não encontrado para pergunta sobre PyTorch" width="450"> | <img src="assets/13-semana-6-aprovacao.jpg" alt="Pipelines de RAG com revisão pendente da educadora e prática bloqueada" width="450"> |
+| A busca evita apresentar explicação não cadastrada nesse caso observado. | A prática permanece bloqueada até aprovação da educadora. |
 
 ### Identidade visual
 
-Paleta aproximada extraída das capturas originais (JPEG), não tokens oficiais do CSS:
+Paleta aproximada obtida por amostragem das capturas JPEG originais, **não** tokens oficiais do CSS:
 
-| Uso | Cor |
+| Uso | Cor aproximada |
 | --- | --- |
-| Fundo lilás suave | `#F3EBF3` |
-| Superfícies brancas | `#FFFFFF` |
-| Barra de progresso lilás | `#DDCFE1` |
-| Destaques | Roxo e lilás |
-| Texto | Preto arroxeado |
+| Fundo lilás suave | `#F3ECF4` |
+| Roxo principal (botões) | `#7F459A` |
+| Cartões lilás | `#E9DCF0` |
+| Cartões amarelo-creme | `#FCF0D8` |
+| Feedback positivo | `#E2F2E8` |
+| Superfícies | `#FFFFFF` |
+| Texto e contornos escuros | `#1D1524` |
 
-Preservar a identidade original nas futuras capas, diagramas e galeria. Não utilizar imagens simuladas como evidências do produto.
+As capturas não foram redesenhadas nem substituídas por imagens simuladas.
 
 ## 5. Equipe e conquista
 
@@ -105,6 +130,8 @@ Este diagrama representa uma arquitetura desejada, não a implementação técni
 
 ## 8. IA responsável e privacidade
 
+Na demonstração, a interface informa que e-mail, progresso e avaliações ficam no navegador. A coleta sem nome ou e-mail para análise pedagógica é uma proposta para a versão real, não um sistema implementado nesta versão. A declaração de privacidade foi visualizada; não foi auditada tecnicamente.
+
 - Utilizar materiais reais somente com autorização e curadoria.
 - Priorizar respostas fundamentadas e identificação de fontes.
 - Sinalizar ausência de informação na base.
@@ -118,7 +145,7 @@ Esses princípios são requisitos propostos para evolução, não certificação
 | Etapa | Entrega | Status |
 | --- | --- | --- |
 | 0 | Protótipo e apresentação no desafio | Concluída |
-| 1 | Documentação, galeria e evidências | Em andamento |
+| 1 | Documentação e galeria de interface com verificação demonstrativa | Concluída (14/12/2026); evidências da premiação e perfis pendentes |
 | 2 | Entrevistas com alunas e egressas | Planejada |
 | 3 | Piloto com materiais autorizados | Planejada |
 | 4 | Avaliação de respostas e aprendizagem | Planejada |
@@ -132,7 +159,7 @@ Esses princípios são requisitos propostos para evolução, não certificação
 - Satisfação das participantes e intenção de reutilização.
 - Desempenho em atividades de aprendizagem antes e depois do piloto, quando viável.
 
-Ainda não há resultados de validação documentados neste repositório.
+A [verificação exploratória do protótipo](EVIDENCIAS.md) registra resultados funcionais de uma sessão de demonstração, não resultados de pesquisa com usuárias. Ainda não há dados de piloto ou métricas de impacto documentados.
 
 ## 11. Evolução e propriedade intelectual
 
@@ -140,4 +167,4 @@ A eventual evolução para MVP ou startup depende de alinhamento entre as integr
 
 ---
 
-**Histórico:** registro inicial em 8 de novembro de 2026; documentação ampliada em 14 de dezembro de 2026.
+**Histórico:** registro inicial em 8 de novembro de 2026; documentação ampliada em 14 de dezembro de 2026; verificação funcional e 15 capturas reais adicionadas na mesma data.
