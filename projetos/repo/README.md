@@ -23,6 +23,9 @@ Uma bibliotecária digital com IA que reúne consulta a conteúdos educacionais,
 
 | Funcionalidade | Objetivo | Estágio documentado |
 | --- | --- | --- |
+| Trilha de aprendizagem | Organizar módulos por semana e exibir progresso | Visível nas capturas |
+| Catálogo de materiais | Exibir objetivos, tipos de arquivos e respectivas origens | Visível nas capturas |
+| Busca | Disponibilizar acesso à pesquisa | Controle visível; funcionamento não testado |
 | Consulta a conteúdos | Facilitar a recuperação de conhecimento previamente estudado | Experiência apresentada no protótipo |
 | Revisão | Apoiar a retomada de conceitos | Experiência apresentada no protótipo |
 | Prática com feedback | Apoiar a aplicação de conhecimentos | Experiência apresentada no protótipo |
@@ -37,7 +40,31 @@ A tabela descreve o escopo registrado pela equipe; não constitui auditoria func
 
 [Acessar o protótipo original](https://reporeprograma.vercel.app/).
 
-A galeria de telas será incorporada após captura da interface original, preservando logotipo, tipografia e cores da versão apresentada. Não serão utilizadas imagens simuladas como evidências do produto.
+### Evidências da interface original
+
+Capturas fornecidas pela participante em 14 de dezembro de 2026, em modo demonstração, mostram a tela **Minha trilha**:
+
+- Indicador de progresso (0 de 9 etapas concluídas, 0% no exemplo).
+- Navegação por semanas (S1 a S6 visíveis).
+- Módulo Fundamentos de Python, com objetivos de aprendizagem.
+- Catálogo de materiais por tipo: Notebook (Jupyter) e Slides (PDF), com nome do arquivo, origem e indicação de Educadora / Coordenação.
+- Botão de busca e navegação inferior entre Trilha, Consultar e praticar e Sair.
+
+A presença dos controles é evidência visual, não teste de funcionamento. As imagens ainda não estão anexadas ao repositório.
+
+### Identidade visual
+
+Paleta aproximada extraída das capturas originais (JPEG), não tokens oficiais do CSS:
+
+| Uso | Cor |
+| --- | --- |
+| Fundo lilás suave | `#F3EBF3` |
+| Superfícies brancas | `#FFFFFF` |
+| Barra de progresso lilás | `#DDCFE1` |
+| Destaques | Roxo e lilás |
+| Texto | Preto arroxeado |
+
+Preservar a identidade original nas futuras capas, diagramas e galeria. Não utilizar imagens simuladas como evidências do produto.
 
 ## 5. Equipe e conquista
 
