@@ -26,7 +26,7 @@ Coorte retrospectiva exploratória, usando registros desidentificados da Nexus C
 | Sem registro prévio de DRC | 8.537 | 43.343 | 19,70% |
 | Total | 8.830 | 44.153 | — |
 
-Diferença bruta de aproximadamente **16,47 pontos percentuais**. O estudo descreve associação, não causalidade. Ausência de registro não equivale à ausência de doença. Não houve ajuste por confundidores; não se demonstrou redução de custos ou efetividade de intervenção. I48 (fibrilação/flutter atrial) foi recorte exploratório complementar; resultados completos não estão consolidados na V3.
+Diferença bruta de aproximadamente **16,5 pontos percentuais** (16,48 a partir das contagens; a V3 preserva 16,47 pela subtração dos percentuais arredondados). O estudo descreve associação, não causalidade. Ausência de registro não equivale à ausência de doença. Não houve ajuste por confundidores; não se demonstrou redução de custos ou efetividade de intervenção. I48 (fibrilação/flutter atrial) foi recorte exploratório complementar; resultados completos não estão consolidados na V3.
 
 ## Entregas e evolução
 - Pôster científico: *Quando coração e rins se encontram*.
@@ -40,6 +40,9 @@ Diferença bruta de aproximadamente **16,47 pontos percentuais**. O estudo descr
 - [Tabela agregada I50 (CSV)](data/resultados-agregados-i50.csv).
 - [Metodologia](docs/metodologia.md).
 - [Governança e roadmap](docs/governanca-e-roadmap.md).
+- [Pôster científico final (PDF)](evidencias/Time14_Biohacking_Poster_Final.pdf), com créditos da equipe.
+- [Gráfico de internações I50](evidencias/Time14_Grafico_Internacoes_I50.png) — estimativas de intervalos de confiança do material histórico, ainda sem revisão independente.
+- [Notebook inicial I48](notebooks/Time14_Nexus_Analise.ipynb) e [perfil exploratório de medicamentos](notebooks/Time14_Perfil_Medicamentos_DRC.ipynb), sem dados brutos e sem outputs por paciente. Esses notebooks não constituem pipeline completo validado para reproduzir a análise final I50.
 
 ## Governança e próximos passos
 O item 8.4 do edital atribui os materiais às respectivas equipes e autoriza divulgação/reutilização pela organização e apoiadores com crédito. Este case público apresenta apenas síntese, resultados agregados e links já divulgados. Arquivos de pesquisa e fontes de dados não devem ser publicados sem revisão de permissões e autoria. Não é um dispositivo clínico nem recomendação terapêutica.
