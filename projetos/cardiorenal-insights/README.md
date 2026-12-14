@@ -34,6 +34,13 @@ Diferença bruta de aproximadamente **16,47 pontos percentuais**. O estudo descr
 - Notebooks de análise exploratória e documentação metodológica.
 - V3 pós-evento: narrativa interativa, comparação por barras, pictogramas e proporção relativa; versão não submetida como entrega original.
 
+## Arquivos deste case
+
+- [Protótipo narrativo V3 (HTML)](cardiorenal-v3.html) — baixe e abra em um navegador para interagir.
+- [Tabela agregada I50 (CSV)](data/resultados-agregados-i50.csv).
+- [Metodologia](docs/metodologia.md).
+- [Governança e roadmap](docs/governanca-e-roadmap.md).
+
 ## Governança e próximos passos
 O item 8.4 do edital atribui os materiais às respectivas equipes e autoriza divulgação/reutilização pela organização e apoiadores com crédito. Este case público apresenta apenas síntese, resultados agregados e links já divulgados. Arquivos de pesquisa e fontes de dados não devem ser publicados sem revisão de permissões e autoria. Não é um dispositivo clínico nem recomendação terapêutica.
 
