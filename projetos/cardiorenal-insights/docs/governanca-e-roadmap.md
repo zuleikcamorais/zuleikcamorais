@@ -3,10 +3,10 @@
 Equipe: Zuleica Morais, Laércio Simões e Karen Costa. Projeto coletivo Time 14 — Biohacking. O edital (item 8.4) estabelece titularidade dos materiais pela equipe; divulgação e reutilização pela organização e apoiadores com crédito.
 
 ## Ativos e estado
-- Pôster científico final: existente; arquivo original preservado na biblioteca privada.
+- Pôster científico final: versão final com créditos preservada na pasta `evidencias/`.
 - Dashboard original: https://cardiorenal-insights.lovable.app/
 - Protótipo narrativo V3: HTML preservado neste case; evolução pós-evento.
-- Notebooks, dossiê de ensaio e roteiro de vídeo: materiais de trabalho localizados; revisar antes de divulgação integral.
+- Notebooks exploratórios sem execução incorporada: publicados na pasta `notebooks/`. Dossiê de ensaio e roteiro de vídeo: materiais de trabalho localizados; revisar para divulgação integral.
 - Vídeo final e arquivos completos de resultados estratificados: ainda não recuperados.
 - Dados brutos: não disponibilizados aqui; proibição de reidentificação.
 
