@@ -93,19 +93,29 @@ As capturas não foram redesenhadas nem substituídas por imagens simuladas.
 
 ## 5. Equipe e conquista
 
-A equipe conquistou o campeonato no Meetup Challenge da {reprograma}, em 7 de novembro de 2026.
+🏆 **Equipe campeã do Meetup Challenge da {reprograma} — 7 de novembro de 2026.**
+
+A composição abaixo foi conferida diretamente nas marcações da [publicação de Zuleica sobre a conquista no LinkedIn](https://lnkd.in/p/d4j4S7bF).
 
 | Integrante | Perfil profissional |
 | --- | --- |
 | Zuleica Morais Firmino | [LinkedIn](https://www.linkedin.com/in/zuleica-morais-firmino-117b3319/) · [GitHub](https://github.com/zuleikcamorais) |
-| Karen Costa | Link a confirmar |
-| Alexsandra Moura | Link a confirmar |
-| Tatiana Dinato | Link a confirmar |
-| Mirasnava | Link a confirmar |
+| Karen Costa | [LinkedIn](https://www.linkedin.com/in/karen-costa-maio91/) |
+| Alexsandra Moura | [LinkedIn](https://www.linkedin.com/in/alexsandramoura/) |
+| Tatiana Dinato | [LinkedIn](https://www.linkedin.com/in/tati-dinato/) |
+| Miroslava Godoy | [LinkedIn](https://www.linkedin.com/in/mirosgodoy/en/) |
 
-O Repô é uma construção coletiva. Os créditos da concepção e do protótipo são compartilhados pela equipe.
+O Repô é uma construção coletiva. Os créditos da concepção e do protótipo são compartilhados pela equipe; a lista acima registra a autora da publicação e as quatro companheiras marcadas nela.
 
-O registro da premiação consta no portfólio da participante; fotos, certificados ou publicação oficial da conquista ainda precisam ser incorporados e verificados.
+### Evidências e reconhecimento público
+
+| Registro | O que documenta |
+| --- | --- |
+| [Publicação de Zuleica Morais Firmino: Somos campeãs do Meetup Challenge](https://lnkd.in/p/d4j4S7bF) | Relato da conquista, contexto do desafio, proposta do Repô, imagens da publicação e reconhecimento às colegas. Inclui comentário de Karen Costa sobre a colaboração e a vitória. |
+| [Anúncio institucional do Meetup Challenge pela {reprograma}](https://pt.linkedin.com/posts/reprogramabr_reprograma-mulheresemtecnologia-hackathon-activity-7520537108474716161-SLcI) | Confirma a organização do evento, a data de 7 de novembro, o formato multidisciplinar e o objetivo de criar protótipos para necessidades da comunidade. |
+| [Página institucional da {reprograma} no LinkedIn](https://www.linkedin.com/company/reprogramabr/) | Referência à organização responsável pelo desafio. |
+
+**Nota de evidência:** a postagem da participante confirma seu relato da vitória e permite verificar os créditos. O anúncio institucional comprova a realização prevista do evento, mas não anuncia o resultado. Uma publicação institucional específica da premiação ou certificado oficial não foi localizado até 14/12/2026.
 
 ## 6. Minha contribuição
 
@@ -145,7 +155,7 @@ Esses princípios são requisitos propostos para evolução, não certificação
 | Etapa | Entrega | Status |
 | --- | --- | --- |
 | 0 | Protótipo e apresentação no desafio | Concluída |
-| 1 | Documentação e galeria de interface com verificação demonstrativa | Concluída (14/12/2026); evidências da premiação e perfis pendentes |
+| 1 | Documentação e galeria de interface com verificação demonstrativa | Concluída (14/12/2026); galeria, relato público da conquista e perfis da equipe incorporados; anúncio institucional do resultado ainda não localizado |
 | 2 | Entrevistas com alunas e egressas | Planejada |
 | 3 | Piloto com materiais autorizados | Planejada |
 | 4 | Avaliação de respostas e aprendizagem | Planejada |
