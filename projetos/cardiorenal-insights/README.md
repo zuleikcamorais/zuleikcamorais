@@ -40,6 +40,7 @@ Diferença bruta de aproximadamente **16,5 pontos percentuais** (16,48 a partir 
 - [Tabela agregada I50 (CSV)](data/resultados-agregados-i50.csv).
 - [Metodologia](docs/metodologia.md).
 - [Governança e roadmap](docs/governanca-e-roadmap.md).
+- [Roteiro de apresentação (até 1 min)](docs/roteiro-video.md).
 - [Pôster científico final (PDF)](evidencias/Time14_Biohacking_Poster_Final.pdf), com créditos da equipe.
 - [Gráfico de internações I50](evidencias/Time14_Grafico_Internacoes_I50.png) — estimativas de intervalos de confiança do material histórico, ainda sem revisão independente.
 - [Notebook inicial I48](notebooks/Time14_Nexus_Analise.ipynb) e [perfil exploratório de medicamentos](notebooks/Time14_Perfil_Medicamentos_DRC.ipynb), sem dados brutos e sem outputs por paciente. Esses notebooks não constituem pipeline completo validado para reproduzir a análise final I50.
