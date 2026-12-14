@@ -9,6 +9,16 @@ Desenvolvi projetos práticos com IA para pesquisa de notícias, propostas comer
 
 ## Projetos de IA em destaque
 
+### CardioRenal Insights — Real-World Evidence e saúde cardiovascular
+
+Projeto coletivo do Time 14 — Biohacking, durante o Study-a-thon RWE Brasil 2026 (Dasa). Liderei a organização do sprint, contribuí para a estruturação da pergunta de pesquisa, a lógica exploratória em Colab, a consolidação do pôster e o storytelling.
+
+Na coorte analisada de 44.153 pacientes com insuficiência cardíaca, a proporção de internação em 12 meses foi de 36,17% com registro prévio de DRC e 19,70% sem esse registro. Comparação descritiva bruta, sem inferência causal.
+
+**Equipe:** Zuleica Morais, Laércio Simões e Karen Costa.
+
+[Estudo de caso e contribuição individual](projetos/cardiorenal-insights/README.md) · [Dashboard original](https://cardiorenal-insights.lovable.app/)
+
 ### Headhunter AI — candidatura assistida por IA
 
 Estudo de caso de uma candidatura real à Fundação Bradesco com apoio do ChatGPT Work. Documentei a análise da vaga, minha autorização para usar o currículo e avançar nas etapas do formulário, e a confirmação de recebimento no portal.
@@ -125,4 +135,4 @@ Planejamento estratégico, gestão de projetos e operações, dados para decisã
 
 [Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/zuleica-morais-firmino-117b3319/)
 
-Atualizado em 21 de novembro de 2026.
+Atualizado em 14 de dezembro de 2026.
