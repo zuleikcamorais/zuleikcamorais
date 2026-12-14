@@ -1,0 +1,48 @@
+# CardioRenal Insights — evidência de mundo real em saúde cardiovascular
+
+**Study-a-thon RWE Brasil 2026 | Time 14 — Biohacking | 5–9 de dezembro de 2026**
+
+Projeto coletivo de ciência de dados e visualização, desenvolvido na maratona organizada pela Dasa, com apoio da ABSS, Precision Data e Myralis. Este case documenta a contribuição profissional de Zuleica Morais e os resultados agregados do trabalho, sem reivindicar autoria exclusiva.
+
+[Dashboard original da equipe](https://cardiorenal-insights.lovable.app/) · [Insuficiência cardíaca](https://cardiorenal-insights.lovable.app/insuficiencia-cardiaca)
+
+## Problema e objetivo
+A utilização hospitalar pode diferir entre pacientes com insuficiência cardíaca e registros prévios de doença renal crônica (DRC). O desafio foi transformar registros administrativos do SUS em uma pergunta investigável e em evidência descritiva compreensível para diferentes públicos.
+
+## Minha contribuição
+- Liderança e coordenação do Time 14, planejamento do sprint e alinhamento das entregas.
+- Estruturação da pergunta PICOT, definição inicial das janelas temporais e preparação da lógica exploratória em Google Colab.
+- Consolidação do pôster científico, revisão de coerência entre narrativa, números e dashboard.
+- Evolução pós-evento do storytelling, com protótipo narrativo V3 em HTML, CSS e JavaScript.
+
+**Créditos do projeto coletivo:** Zuleica Morais, Laércio Simões e Karen Costa (conforme pôster final). Laércio contribuiu com revisão metodológica e análise; Karen com o dashboard. A divisão detalhada das contribuições poderá ser validada pela equipe.
+
+## Método e evidência
+Coorte retrospectiva exploratória, usando registros desidentificados da Nexus Cardiometabólico (SIA/SUS e SIH/SUS, 2022–2025). Primeiro registro ambulatorial elegível observado de insuficiência cardíaca (CID-10 I50) em 2023–2024; exposição: registro prévio de DRC (N18) nos 12 meses completos anteriores; desfecho: ao menos uma internação por qualquer causa nos 12 meses completos posteriores. O mês-índice fica fora das janelas.
+
+| Grupo | Internados | Elegíveis | Proporção |
+| --- | ---: | ---: | ---: |
+| Com registro prévio de DRC | 293 | 810 | 36,17% |
+| Sem registro prévio de DRC | 8.537 | 43.343 | 19,70% |
+| Total | 8.830 | 44.153 | — |
+
+Diferença bruta de aproximadamente **16,47 pontos percentuais**. O estudo descreve associação, não causalidade. Ausência de registro não equivale à ausência de doença. Não houve ajuste por confundidores; não se demonstrou redução de custos ou efetividade de intervenção. I48 (fibrilação/flutter atrial) foi recorte exploratório complementar; resultados completos não estão consolidados na V3.
+
+## Entregas e evolução
+- Pôster científico: *Quando coração e rins se encontram*.
+- Dashboard interativo original, narrativa e roteiro de vídeo de até um minuto.
+- Notebooks de análise exploratória e documentação metodológica.
+- V3 pós-evento: narrativa interativa, comparação por barras, pictogramas e proporção relativa; versão não submetida como entrega original.
+
+## Governança e próximos passos
+O item 8.4 do edital atribui os materiais às respectivas equipes e autoriza divulgação/reutilização pela organização e apoiadores com crédito. Este case público apresenta apenas síntese, resultados agregados e links já divulgados. Arquivos de pesquisa e fontes de dados não devem ser publicados sem revisão de permissões e autoria. Não é um dispositivo clínico nem recomendação terapêutica.
+
+Próximos passos: confirmar números de I48 e estratificações, recuperar referências completas e código reproduzível, avaliar confundimento e viabilidade de artigo científico com aprovação da equipe. Não houve comprovação de premiação; projeto registrado como participação.
+
+## Referências do trabalho
+- Study-a-thon RWE Brasil 2026, edital oficial, itens 1.4, 1.5 e 8.4.
+- Precision Data, *Nexus Cardiometabólico — Guia da base e da coorte*, versão 2026.11.
+- Oliveira et al., referência metodológica registrada pela equipe: https://doi.org/10.1002/pds.70391 (verificação bibliográfica pendente).
+- Pôster final e documentação do sprint do Time 14.
+
+Atualização: 14/12/2026.
