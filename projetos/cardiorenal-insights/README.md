@@ -15,7 +15,11 @@ A utilização hospitalar pode diferir entre pacientes com insuficiência cardí
 - Consolidação do pôster científico, revisão de coerência entre narrativa, números e dashboard.
 - Evolução pós-evento do storytelling, com protótipo narrativo V3 em HTML, CSS e JavaScript.
 
-**Créditos do projeto coletivo:** Zuleica Morais, Laércio Simões e Karen Costa (conforme pôster final). Laércio contribuiu com revisão metodológica e análise; Karen com o dashboard. A divisão detalhada das contribuições poderá ser validada pela equipe.
+**Créditos do projeto coletivo:** Zuleica Morais, Laércio Simões e Karen Costa (conforme pôster final). Laércio contribuiu com revisão metodológica e análise; Karen com o dashboard. A concordância prévia da equipe foi informada por Zuleica em 22/12/2026; a formalização documental consta na [matriz CRediT](CONTRIBUTORS.md), sem assinatura individual desta versão.
+
+**Portfólios:** [Zuleica](https://github.com/zuleikcamorais) · [Laércio](https://github.com/laerciosimoes) · Karen (link a confirmar).
+
+[Repositório técnico do Laércio](https://github.com/laerciosimoes/CardioRenal-Insights) · [Governança de autoria](GOVERNANCE.md) · [Citação científica](CITATION.cff)
 
 ## Método e evidência
 Coorte retrospectiva exploratória, usando registros desidentificados da Nexus Cardiometabólico (SIA/SUS e SIH/SUS, 2022–2025). Primeiro registro ambulatorial elegível observado de insuficiência cardíaca (CID-10 I50) em 2023–2024; exposição: registro prévio de DRC (N18) nos 12 meses completos anteriores; desfecho: ao menos uma internação por qualquer causa nos 12 meses completos posteriores. O mês-índice fica fora das janelas.
@@ -56,4 +60,4 @@ Próximos passos: confirmar números de I48 e estratificações, recuperar refer
 - Oliveira et al., referência metodológica registrada pela equipe: https://doi.org/10.1002/pds.70391 (verificação bibliográfica pendente).
 - Pôster final e documentação do sprint do Time 14.
 
-Atualização: 14/12/2026.
+Atualização: 22/12/2026.
