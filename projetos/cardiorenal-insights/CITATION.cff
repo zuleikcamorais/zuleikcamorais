@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Ao referenciar o projeto coletivo CardioRenal Insights, credite os três integrantes."
+title: "CardioRenal Insights — evidência de mundo real em saúde cardiovascular"
+type: software
+authors:
+  - name: "Zuleica Morais Firmino"
+  - name: "Laércio Simões"
+  - name: "Karen Costa"
+url: "https://github.com/zuleikcamorais/zuleikcamorais/tree/main/projetos/cardiorenal-insights"
+abstract: "Projeto coletivo do Time 14 — Biohacking, Study-a-thon RWE Brasil 2026. Estudo exploratório descritivo e visualização de resultados agregados."
