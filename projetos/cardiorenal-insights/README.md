@@ -17,7 +17,7 @@ A utilização hospitalar pode diferir entre pacientes com insuficiência cardí
 
 **Créditos do projeto coletivo:** Zuleica Morais, Laércio Simões e Karen Costa (conforme pôster final). Laércio contribuiu com revisão metodológica e análise; Karen com o dashboard. A concordância prévia da equipe foi informada por Zuleica em 22/12/2026; a formalização documental consta na [matriz CRediT](CONTRIBUTORS.md), sem assinatura individual desta versão.
 
-**Portfólios:** [Zuleica](https://github.com/zuleikcamorais) · [Laércio](https://github.com/laerciosimoes) · Karen (link a confirmar).
+**Portfólios:** [Zuleica](https://github.com/zuleikcamorais) · [Laércio](https://github.com/laerciosimoes) · [Karen](https://github.com/karen-costa-dev).
 
 [Repositório técnico do Laércio](https://github.com/laerciosimoes/CardioRenal-Insights) · [Governança de autoria](GOVERNANCE.md) · [Citação científica](CITATION.cff)
 
